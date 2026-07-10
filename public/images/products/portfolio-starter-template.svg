@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio Starter Template product preview</title>
+  <desc id="desc">Black and white product preview showing a minimal portfolio webpage layout.</desc>
+  <rect width="1200" height="900" fill="#fafafa"/>
+  <radialGradient id="g" cx="35%" cy="25%" r="60%">
+    <stop offset="0" stop-color="#dedede"/>
+    <stop offset="1" stop-color="#fafafa"/>
+  </radialGradient>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <rect x="130" y="118" width="940" height="650" rx="34" fill="#fff" stroke="#111" stroke-width="4"/>
+  <rect x="130" y="118" width="940" height="82" rx="34" fill="#fff"/>
+  <line x1="130" y1="200" x2="1070" y2="200" stroke="#111" stroke-width="4"/>
+  <circle cx="178" cy="159" r="13" fill="#111"/>
+  <circle cx="218" cy="159" r="13" fill="#d6d6d6"/>
+  <circle cx="258" cy="159" r="13" fill="#d6d6d6"/>
+  <rect x="188" y="282" width="428" height="62" rx="12" fill="#111"/>
+  <rect x="188" y="382" width="330" height="24" rx="12" fill="#9d9d9d"/>
+  <rect x="188" y="430" width="386" height="24" rx="12" fill="#d8d8d8"/>
+  <rect x="188" y="512" width="180" height="54" rx="27" fill="#111"/>
+  <rect x="392" y="512" width="176" height="54" rx="27" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="690" y="278" width="282" height="330" rx="30" fill="#f4f4f4" stroke="#111" stroke-width="3"/>
+  <rect x="724" y="314" width="214" height="120" rx="22" fill="#111"/>
+  <rect x="724" y="468" width="166" height="24" rx="12" fill="#a7a7a7"/>
+  <rect x="724" y="516" width="214" height="24" rx="12" fill="#d2d2d2"/>
+  <text x="188" y="704" fill="#111" font-family="Arial, sans-serif" font-size="42" font-weight="700">PORTFOLIO STARTER</text>
+  <text x="188" y="744" fill="#707070" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="8">LARAVEL / REACT / TAILWIND</text>
+</svg>

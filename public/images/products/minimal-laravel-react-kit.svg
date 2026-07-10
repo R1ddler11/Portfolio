@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Minimal Laravel React Kit product preview</title>
+  <desc id="desc">Black and white product preview showing backend and frontend blocks.</desc>
+  <rect width="1200" height="900" fill="#f9f9f9"/>
+  <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200M0 720H1200M120 0V900M240 0V900M360 0V900M480 0V900M600 0V900M720 0V900M840 0V900M960 0V900M1080 0V900" stroke="#e6e6e6" stroke-width="2"/>
+  <rect x="116" y="120" width="968" height="660" rx="38" fill="#fff" stroke="#111" stroke-width="4"/>
+  <rect x="176" y="188" width="352" height="220" rx="30" fill="#111"/>
+  <rect x="580" y="188" width="344" height="220" rx="30" fill="#f1f1f1" stroke="#111" stroke-width="4"/>
+  <rect x="176" y="458" width="748" height="88" rx="26" fill="#f6f6f6" stroke="#111" stroke-width="3"/>
+  <rect x="220" y="492" width="206" height="20" rx="10" fill="#111"/>
+  <rect x="466" y="492" width="306" height="20" rx="10" fill="#bcbcbc"/>
+  <rect x="176" y="590" width="214" height="92" rx="26" fill="#111"/>
+  <rect x="432" y="590" width="236" height="92" rx="26" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="710" y="590" width="214" height="92" rx="26" fill="#111"/>
+  <text x="220" y="318" fill="#fff" font-family="Arial, sans-serif" font-size="38" font-weight="700">API</text>
+  <text x="662" y="318" fill="#111" font-family="Arial, sans-serif" font-size="38" font-weight="700">UI</text>
+  <text x="176" y="742" fill="#111" font-family="Arial, sans-serif" font-size="42" font-weight="700">LARAVEL REACT KIT</text>
+  <text x="176" y="782" fill="#707070" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="8">ROUTES / COMPONENTS / CONTENT</text>
+</svg>
